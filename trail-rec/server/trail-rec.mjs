@@ -29024,7 +29024,7 @@ async function runMcp(version) {
 }
 //#endregion
 //#region cli/main.ts
-var VERSION = "0.1.11+a9d2c4a";
+var VERSION = "0.1.11+adf5605";
 var HELP = `trail-rec: teammates' feedback on shared recordings, for agents
 
 Usage:
